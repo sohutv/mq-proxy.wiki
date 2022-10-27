@@ -70,7 +70,7 @@
 
 MQ-Proxy设计整体如下：
 
-![image](https://user-images.githubusercontent.com/10137071/198184690-5c91a13a-b5fc-4417-995c-a5d7406385e1.png)
+<img src='https://user-images.githubusercontent.com/10137071/198184690-5c91a13a-b5fc-4417-995c-a5d7406385e1.png' width="50%" height="50%">
 
 1. 客户端采用HTTP协议，通过MQ-Proxy进行通信，发送生产消息或消费消息的请求。
 2. MQ-Proxy获取到客户端的请求后，采用原生的RocketMQ协议，与Broker进行通信，发送消息或拉取消息，并将结果返回给客户端，从而屏蔽了客户端与RocketMQ交互的细节。
@@ -79,7 +79,7 @@ MQ-Proxy设计整体如下：
 
 **1 MQ-Proxy消息生产的设计**
 
-![image](https://user-images.githubusercontent.com/10137071/198184822-68a0b5c2-c918-419d-adc0-9e98c2d791d8.png)
+<img src='https://user-images.githubusercontent.com/10137071/198184822-68a0b5c2-c918-419d-adc0-9e98c2d791d8.png' width="50%" height="50%">
 
 1. 业务人员先在MQCloud中申请创建HTTP协议的生产者，MQCloud会存储并标识哪些生产者是HTTP协议的。
 
