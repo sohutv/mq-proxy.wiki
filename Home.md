@@ -95,7 +95,7 @@ HTTP协议的消息生产相对简单，消费相对会复杂一些，下面看�
 
 **2 MQ-Proxy消息消费的设计**
 
-![image](https://user-images.githubusercontent.com/10137071/198184881-61f83249-c5a7-4b45-ad40-09d914beb3ca.png)
+<img src='https://user-images.githubusercontent.com/10137071/198184881-61f83249-c5a7-4b45-ad40-09d914beb3ca.png' width="50%" height="50%">
 
 1. 业务人员先在MQCloud中申请创建HTTP协议的消费者，MQCloud会存储并标识哪些消费者是HTTP协议的。
 
@@ -115,7 +115,7 @@ HTTP协议的消息生产相对简单，消费相对会复杂一些，下面看�
 
 根据之前的可行性分析已知，消息消费是有状态的，故需要设计统一的队列偏移量结构，如下：
 
-![2](https://user-images.githubusercontent.com/10137071/198183505-27638e67-80b6-4849-a87b-0646cc8bc58a.png)
+<img src='https://user-images.githubusercontent.com/10137071/198183505-27638e67-80b6-4849-a87b-0646cc8bc58a.png' width="50%" height="50%">
 
 上图的结构标识某个消费组(cosnumer)所消费的topic的队列和偏移量进度，其中：
 
@@ -192,7 +192,7 @@ MQ-Proxy收到消费请求后，通过clientId即可区分不同的客户端。
 
 广播模式的队列偏移量结构如下：
 
-![9](https://user-images.githubusercontent.com/10137071/198183708-40617004-a12f-40de-bcae-7391a4998173.png)
+<img src='![9](https://user-images.githubusercontent.com/10137071/198183708-40617004-a12f-40de-bcae-7391a4998173.png' width="50%" height="50%">
 
 同一个消费组下，每个clientId拥有自己的队列和偏移量结构，从而可以实现每个clientId的客户端实现消费进度的隔离，使得不同clientId的客户端可以消费所有的消息。
 
